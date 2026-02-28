@@ -62,26 +62,26 @@ export default function Protocol() {
 
     return (
         <section ref={containerRef} id="protocol" className="w-full bg-background relative pb-0">
-            <div className="pt-32 pb-4 px-6 md:px-16 max-w-7xl mx-auto flex justify-between items-end">
-                <h2 className="heading-hover font-heading font-black text-5xl md:text-7xl tracking-tighter uppercase"><StaggerText>How The System</StaggerText><br /><span className="text-primary italic font-drama">Works.</span></h2>
+            <div className="pt-20 md:pt-32 pb-4 px-4 md:px-16 max-w-7xl mx-auto flex justify-between items-end">
+                <h2 className="heading-hover font-heading font-black text-4xl md:text-5xl lg:text-7xl tracking-tighter uppercase"><StaggerText>How The System</StaggerText><br /><span className="text-primary italic font-drama">Works.</span></h2>
             </div>
 
-            <div className="relative max-w-7xl mx-auto px-6 md:px-16" style={{ minHeight: `${PROTOCOL_STEPS.length * 80}vh` }}>
+            <div className="relative max-w-7xl mx-auto px-4 md:px-16" style={{ minHeight: `${PROTOCOL_STEPS.length * 70}vh` }}>
                 {PROTOCOL_STEPS.map((step, i) => (
                     <div
                         key={i}
-                        className="protocol-card sticky top-32 w-full h-[70vh] rounded-[3rem] bg-surface flex flex-col md:flex-row overflow-hidden border border-surface shadow-[0_-20px_40px_rgba(0,0,0,0.5)] mb-8"
+                        className="protocol-card sticky top-20 md:top-32 w-full min-h-[80vh] md:h-[70vh] rounded-[2rem] md:rounded-[3rem] bg-surface flex flex-col md:flex-row overflow-hidden border border-surface shadow-[0_-20px_40px_rgba(0,0,0,0.5)] mb-8"
                     >
                         {/* Visual Side */}
-                        <div className="w-full md:w-1/2 h-1/2 md:h-full bg-black relative flex items-center justify-center border-b md:border-b-0 md:border-r border-surface">
+                        <div className="w-full md:w-1/2 h-48 sm:h-64 md:h-full bg-black relative flex items-center justify-center border-b md:border-b-0 md:border-r border-surface">
                             <step.AnimComponent />
                         </div>
 
                         {/* Content Side */}
-                        <div className="w-full md:w-1/2 h-1/2 md:h-full p-10 md:p-20 flex flex-col justify-center">
-                            <span className="font-mono text-primary text-xl mb-6">Phase {step.num}</span>
-                            <h3 className="font-heading font-bold text-3xl md:text-5xl mb-6">{step.title}</h3>
-                            <p className="font-body text-text/60 text-lg md:text-xl leading-relaxed">{step.desc}</p>
+                        <div className="w-full md:w-1/2 flex-1 md:h-full p-6 sm:p-8 md:p-20 flex flex-col justify-center">
+                            <span className="font-mono text-primary text-base md:text-xl mb-3 md:mb-6">Phase {step.num}</span>
+                            <h3 className="font-heading font-bold text-2xl sm:text-3xl md:text-5xl mb-3 md:mb-6">{step.title}</h3>
+                            <p className="font-body text-text/60 text-base md:text-xl leading-relaxed">{step.desc}</p>
                         </div>
                     </div>
                 ))}

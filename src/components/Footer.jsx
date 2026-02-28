@@ -1,6 +1,6 @@
 export default function Footer() {
     return (
-        <footer className="w-full bg-[#0A0A0A] rounded-t-[4rem] pt-24 pb-8 px-6 md:px-16 mt-[-4rem] relative z-20 border-t border-surface shadow-[0_-10px_40px_rgba(0,0,0,0.8)]">
+        <footer className="w-full bg-[#0A0A0A] rounded-t-[2rem] md:rounded-t-[4rem] pt-16 md:pt-24 pb-8 px-4 md:px-16 mt-[-4rem] relative z-20 border-t border-surface shadow-[0_-10px_40px_rgba(0,0,0,0.8)]">
             <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-20">
 
                 {/* Brand & System Status */}

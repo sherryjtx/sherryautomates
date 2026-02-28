@@ -32,13 +32,13 @@ export default function Features() {
     }, []);
 
     return (
-        <section ref={sectionRef} id="features" className="py-24 px-6 md:px-16 w-full max-w-7xl mx-auto">
+        <section ref={sectionRef} id="features" className="py-16 md:py-24 px-4 md:px-16 w-full max-w-7xl mx-auto">
             <div className="mb-20">
-                <h2 className="heading-hover font-heading font-bold text-4xl md:text-5xl mb-4"><StaggerText>Done-For-You Infrastructure.</StaggerText></h2>
+                <h2 className="heading-hover font-heading font-bold text-3xl md:text-4xl lg:text-5xl mb-4"><StaggerText>Done-For-You Infrastructure.</StaggerText></h2>
                 <p className="font-body text-text/60 max-w-xl text-lg">Stop letting high-value deals slip through the cracks. Our end-to-end AI infrastructure captures, qualifies, and books leads while you sleep.</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                 <DiagnosticShuffler />
                 <TelemetryTypewriter />
                 <CursorProtocolScheduler />
@@ -68,7 +68,7 @@ function DiagnosticShuffler() {
     }, []);
 
     return (
-        <div className="feature-card bg-surface/40 border border-surface rounded-[2rem] p-8 flex flex-col h-[400px] hover:border-surface/80 transition-colors group">
+        <div className="feature-card bg-surface/40 border border-surface rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 flex flex-col h-[350px] md:h-[400px] hover:border-surface/80 transition-colors group">
             <div className="flex-1 relative perspective-1000 flex items-center justify-center">
                 {items.map((item, i) => (
                     <div
@@ -156,7 +156,7 @@ function TelemetryTypewriter() {
     }, []);
 
     return (
-        <div ref={radarRef} className="feature-card bg-surface/40 border border-surface rounded-[2rem] p-8 flex flex-col h-[400px] hover:border-surface/80 transition-colors group">
+        <div ref={radarRef} className="feature-card bg-surface/40 border border-surface rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 flex flex-col h-[350px] md:h-[400px] hover:border-surface/80 transition-colors group">
             <div className="flex-1 relative bg-[#050505] rounded-xl border border-surface/50 overflow-hidden shadow-inner flex items-center justify-center">
 
                 {/* Background Grid */}
@@ -240,7 +240,7 @@ function CursorProtocolScheduler() {
     }, []);
 
     return (
-        <div ref={containerRef} className="feature-card bg-surface/40 border border-surface rounded-[2rem] p-8 flex flex-col h-[400px] hover:border-surface/80 transition-colors group">
+        <div ref={containerRef} className="feature-card bg-surface/40 border border-surface rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 flex flex-col h-[350px] md:h-[400px] hover:border-surface/80 transition-colors group">
             <div className="flex-1 relative flex items-center justify-center bg-background rounded-xl border border-surface/50 p-6 overflow-hidden">
 
                 {/* Calendar Grid */}

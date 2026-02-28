@@ -58,11 +58,11 @@ export default function DiscoveryCall() {
     }, []);
 
     return (
-        <section ref={containerRef} id="discovery" className="w-full py-32 px-6 md:px-16 bg-surface/20 border-t border-b border-surface/50 relative">
+        <section ref={containerRef} id="discovery" className="w-full py-20 md:py-32 px-4 md:px-16 bg-surface/20 border-t border-b border-surface/50 relative">
             <div className="max-w-6xl mx-auto flex flex-col items-center">
 
                 {/* Booking Section Header */}
-                <h2 className="heading-hover font-heading font-black text-4xl md:text-6xl text-center mb-6 tracking-tight">
+                <h2 className="heading-hover font-heading font-black text-3xl sm:text-4xl md:text-6xl text-center mb-6 tracking-tight">
                     <StaggerText>Book A </StaggerText><br className="md:hidden" /><span className="text-primary italic font-drama">Discovery Call.</span>
                 </h2>
 
@@ -71,23 +71,23 @@ export default function DiscoveryCall() {
                 </p>
 
                 {/* Calendly Inline Widget (Raw HTML structure) */}
-                <div className="w-full max-w-4xl mx-auto bg-[#0A0A0A] rounded-3xl overflow-hidden border border-surface/50 shadow-[0_0_40px_rgba(220,20,60,0.1)] mb-32">
-                    <div id="calendly-embed" className="calendly-inline-widget w-full" data-url="https://calendly.com/sherry-sherryautomates/30min?hide_gdpr_banner=1&background_color=1a1a1a&text_color=ffffff&primary_color=dc143c" style={{ minWidth: '320px', height: '700px' }}></div>
+                <div className="w-full max-w-4xl mx-auto bg-[#0A0A0A] rounded-2xl md:rounded-3xl overflow-hidden border border-surface/50 shadow-[0_0_40px_rgba(220,20,60,0.1)] mb-20 md:mb-32">
+                    <div id="calendly-embed" className="calendly-inline-widget w-full" data-url="https://calendly.com/sherry-sherryautomates/30min?hide_gdpr_banner=1&background_color=1a1a1a&text_color=ffffff&primary_color=dc143c" style={{ minWidth: '300px', height: typeof window !== 'undefined' && window.innerWidth < 768 ? '550px' : '700px' }}></div>
                 </div>
 
                 {/* What Happens Section */}
-                <div className="discovery-cards-container w-full flex flex-col items-center pt-16 border-t border-surface/50">
-                    <h2 className="heading-hover font-heading font-black text-3xl md:text-5xl text-center mb-6 tracking-tight">
+                <div className="discovery-cards-container w-full flex flex-col items-center pt-12 md:pt-16 border-t border-surface/50">
+                    <h2 className="heading-hover font-heading font-black text-2xl sm:text-3xl md:text-5xl text-center mb-6 tracking-tight">
                         <StaggerText>What Happens On The </StaggerText><br className="md:hidden" /><span className="text-primary italic font-drama">Call?</span>
                     </h2>
 
-                    <p className="font-body text-lg text-text/60 text-center max-w-2xl mb-16">
+                    <p className="font-body text-base md:text-lg text-text/60 text-center max-w-2xl mb-10 md:mb-16">
                         This isn't a high-pressure sales pitch. It's a 30-minute technical teardown to see if the Speed-to-Lead system can actually scale your agency.
                     </p>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 w-full">
                         {DISCOVERY_ITEMS.map((item, i) => (
-                            <div key={i} className="discovery-card bg-background border border-surface rounded-3xl p-8 hover:border-primary/50 transition-colors group">
+                            <div key={i} className="discovery-card bg-background border border-surface rounded-2xl md:rounded-3xl p-6 md:p-8 hover:border-primary/50 transition-colors group">
                                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6 text-primary font-mono text-xl border border-primary/20 group-hover:bg-primary group-hover:text-background transition-colors">
                                     0{i + 1}
                                 </div>
